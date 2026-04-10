@@ -1,0 +1,18 @@
+# Virtual environment
+SHAP_based_correction_venv/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (optional - ignore if they are very large)
+#*.csv
+#*.xlsxSHAP_based_correction_venv/
+.ipynb_checkpoints/
+__pycache__/

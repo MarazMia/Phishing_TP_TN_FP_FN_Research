@@ -4,8 +4,6 @@ This guide ensures the project is portable and runs with the correct dependencie
 
 ## 1. Environment Setup
 
-Do not copy the virtual environment folder between machines. Create a fresh one for your specific OS using the steps below.
-
 ### **Windows**
 ```powershell
 # Create the environment
